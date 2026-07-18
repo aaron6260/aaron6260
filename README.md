@@ -16,8 +16,8 @@ Power BI, Excel, Python, SQL, R, SAS, Solidworks
 ## Learning Roadmap
 Phase 1 – Analytics Foundations (Current)
 
-  Python as a tool, not a language class,
-  SQL for analysis,
+  Python as a tool, not a language class;
+  SQL for analysis;
   Data cleaning,
   Exploratory Data Analysis (EDA),
   Statistics in context,
