@@ -13,7 +13,7 @@ Power BI, Excel, Python, SQL, R, SAS, Solidworks
 <!--
 ## Contact
 -->
-##Learning Roadmap
+## Learning Roadmap
 Phase 1 – Analytics Foundations (Current)
 
   Python as a tool, not a language class
@@ -27,6 +27,7 @@ Phase 1 – Analytics Foundations (Current)
   Professional coding habits
 
 Phase 2 – Predictive Analytics
+
   Regression
   Classification
   Feature engineering
@@ -34,6 +35,7 @@ Phase 2 – Predictive Analytics
   Explainability
 
 Phase 3 – Data Engineering
+
   APIs
   ETL pipelines
   PostgreSQL
@@ -41,6 +43,7 @@ Phase 3 – Data Engineering
   Automation
 
 Phase 4 – Production Analytics
+
   Dashboards
   Cloud (Azure first)
   Containers
