@@ -16,38 +16,38 @@ Power BI, Excel, Python, SQL, R, SAS, Solidworks
 ## Learning Roadmap
 Phase 1 – Analytics Foundations (Current)
 
-  Python as a tool, not a language class
-  SQL for analysis
-  Data cleaning
-  Exploratory Data Analysis (EDA)
-  Statistics in context
-  Visualization
-  Git/GitHub
-  Documentation
+  Python as a tool, not a language class,
+  SQL for analysis,
+  Data cleaning,
+  Exploratory Data Analysis (EDA),
+  Statistics in context,
+  Visualization,
+  Git/GitHub,
+  Documentation,
   Professional coding habits
 
 Phase 2 – Predictive Analytics
 
-  Regression
-  Classification
-  Feature engineering
-  Model evaluation
+  Regression,
+  Classification,
+  Feature engineering,
+  Model evaluation,
   Explainability
 
 Phase 3 – Data Engineering
 
-  APIs
-  ETL pipelines
-  PostgreSQL
-  Data modeling
+  APIs,
+  ETL pipelines,
+  PostgreSQL,
+  Data modeling,
   Automation
 
 Phase 4 – Production Analytics
 
-  Dashboards
-  Cloud (Azure first)
-  Containers
-  CI/CD
+  Dashboards,
+  Cloud (Azure first),
+  Containers,
+  CI/CD,
   MLOps fundamentals
 
 
